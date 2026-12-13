@@ -3,7 +3,7 @@
 
 package:
   name: r-dfba
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f95a98619321fc1190e1daf2fd2cfc8e529eacba72db7a779f5dac6fae9edc8b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
